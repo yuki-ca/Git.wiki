@@ -25,5 +25,13 @@
 > ssh-keygen -t rsa -f ssh_host_rsa_key
 ## SSHサーバの起動
 > /usr/bin/sshd.exe
-## クライアント側の公開鍵を、サーバ側に登録
-> cd /c/Users/ユーザ名/.ssh/authorized_keys
+***
+# クライアント側の公開鍵を、サーバ側に登録
+## クライアント側の作業
+### 公開鍵をサーバに転送
+> cd /c/Users/ユーザ名/.ssh  
+> scp id_rsa.pub user@gitserver:/c/Users/ユーザ名/.ssh
+## サーバ側の作業
+### 公開鍵の登録
+> cd /c/Users/ユーザ名/.ssh  
+> cat id_rsa.pub >> authorized_keys
