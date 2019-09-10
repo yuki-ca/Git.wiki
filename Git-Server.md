@@ -35,3 +35,11 @@
 ### 公開鍵の登録
 > cd /c/Users/ユーザ名/.ssh  
 > cat id_rsa.pub >> authorized_keys
+***
+# クライアント側の作業
+## クローンの作成
+> git clone ssh://gitserver/c/repos/sample.git
+## リポジトリの登録
+> git remote -v  
+> git remote set-url origin ****  
+> git push
