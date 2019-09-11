@@ -36,11 +36,11 @@
 > cd /c/Users/ユーザ名/.ssh  
 > cat id_rsa.pub >> authorized_keys
 ***
-# クライアント側の作業
-## リポジトリのUpLoadをする場合
+# リポジトリの複製
+## クライアント側 ⇒ サーバ側
 * とりあえず、使う可能性のあるコマンドを羅列
 > git remote -v  
 > git remote set-url origin ssh://gitserver/c/repos/sample.git  
 > git push
-## クローンの作成をする場合
+## サーバ側 ⇒ クライアント側
 > git clone ssh://gitserver/c/repos/sample.git
