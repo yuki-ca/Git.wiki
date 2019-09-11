@@ -37,9 +37,10 @@
 > cat id_rsa.pub >> authorized_keys
 ***
 # クライアント側の作業
-## クローンの作成
-> git clone ssh://gitserver/c/repos/sample.git
-## リポジトリの登録
+## リポジトリのUpLoadをする場合
+* とりあえず、使う可能性のあるコマンドを羅列
 > git remote -v  
-> git remote set-url origin ****  
+> git remote set-url origin ssh://gitserver/c/repos/sample.git  
 > git push
+## クローンの作成をする場合
+> git clone ssh://gitserver/c/repos/sample.git
