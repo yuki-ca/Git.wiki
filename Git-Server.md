@@ -44,4 +44,4 @@
 > git remote set-url origin ssh://user@gitserver/c/repos/sample.git  
 > git push
 ## サーバ側 ⇒ クライアント側
-> git clone ssh://gitserver/c/repos/sample.git
+> git clone ssh://user@gitserver/c/repos/sample.git
