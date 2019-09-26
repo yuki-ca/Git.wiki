@@ -39,8 +39,9 @@
 # リポジトリの複製
 ## クライアント側 ⇒ サーバ側
 * とりあえず、使う可能性のあるコマンドを羅列
+> git remote add origin ssh://user@gitserver/c/repos/sample.git
 > git remote -v  
-> git remote set-url origin ssh://gitserver/c/repos/sample.git  
+> git remote set-url origin ssh://user@gitserver/c/repos/sample.git  
 > git push
 ## サーバ側 ⇒ クライアント側
 > git clone ssh://gitserver/c/repos/sample.git
