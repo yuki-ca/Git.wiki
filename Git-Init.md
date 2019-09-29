@@ -10,6 +10,11 @@
 * マージが面倒？自動でやってくれます！（ある程度）
 # Local
 ## Gitのインストール
+* <<https://git-scm.com/download>>
+* Git Bash（コマンドラインツール）
+## 初期設定
+* $ git config --global user.name "hareyama"
+* $ git config --global user.email hareyama@example.com
 ## ３つの状態
 * 修正済み　　　：ファイルに変更を加えた状態
 * ステージ済み　：コミットの準備ができた状態
