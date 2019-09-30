@@ -22,11 +22,13 @@
 ### 1. 既存のプロジェクトから新たに作成　★
 * $ git init
 * .git ディレクトリ
+* $ git add .
+* $ git commit -m 'first commit'
 ### 2. 既存のGitリポジトリをクローン
-* $ git clone ssh://usr@gitserver/c/git/sample.git
+* $ git clone ssh://usr@gitserver/c/repos/sample.git
 ## ３つの状態
 * 修正済み　　　：ファイルに変更を加えた状態
 * ステージ済み　：コミットの準備ができた状態
 * コミット済み　：ファイルの変更を確定した状態
 
-# Server
+# Server[Server へ](Git Server)
