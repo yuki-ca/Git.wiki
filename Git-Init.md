@@ -2,8 +2,8 @@
 ## バージョン管理システム
 * 集中バージョン管理システム　←　VSS  
 * 分散バージョン管理システム　←　Git  
-## Gitの良いところ（VSSと比べて）
 * イメージ図
+## Gitの良いところ（VSSと比べて）
 * データ損失リスクが低い！（自然にバックアップ）
 * 誰かがチェックアウトすると他の人は編集不可・・・が無い！
 * 履歴管理がプロジェクト単位（VSSはファイル単位）
@@ -12,15 +12,18 @@
 # Local
 ## Gitのインストール
 * <<https://git-scm.com/download>>
+* as-is,as-is?
 * Git Bash（コマンドラインツール）
 ## 初期設定
 * $ git config --global user.name "hareyama"
 * $ git config --global user.email hareyama@example.com
+* $ git config --list
 ## Gitリポジトリの取得
 ### 1. 既存のプロジェクトから新たに作成　★
 * $ git init
 * .git ディレクトリ
 ### 2. 既存のGitリポジトリをクローン
+* $ git clone ssh://usr@gitserver/c/git/sample.git
 ## ３つの状態
 * 修正済み　　　：ファイルに変更を加えた状態
 * ステージ済み　：コミットの準備ができた状態
