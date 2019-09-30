@@ -31,4 +31,4 @@
 * ステージ済み　：コミットの準備ができた状態
 * コミット済み　：ファイルの変更を確定した状態
 
-# Server[Server へ](Git Server)
+# [[Server構築へ|Git Server]]
