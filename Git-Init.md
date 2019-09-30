@@ -15,6 +15,11 @@
 ## 初期設定
 * $ git config --global user.name "hareyama"
 * $ git config --global user.email hareyama@example.com
+## Gitリポジトリの取得
+### 1. 既存のプロジェクトから新たに作成　★
+* $ git init
+* .git ディレクトリ
+### 2. 既存のGitリポジトリをクローン
 ## ３つの状態
 * 修正済み　　　：ファイルに変更を加えた状態
 * ステージ済み　：コミットの準備ができた状態
