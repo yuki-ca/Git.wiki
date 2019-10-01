@@ -55,6 +55,8 @@
 * $ git commit -m 'initial commit'
 * $ git add forgotten_file
 * $ git commit --amend
+## ファイルへの変更の取り消し
+* $ git checkout -- filename
 ## Branchについて
 * あああ
 # [[Server構築へ|Git Server]]
