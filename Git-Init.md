@@ -9,7 +9,7 @@
 * 履歴管理がプロジェクト単位（VSSはファイル単位）
 * Branchにより、複数のプロジェクトを平行開発できる！
 * マージが面倒？自動でやってくれます！（ある程度）
-# Local
+# Localでの作業
 ## Gitのインストール
 * <<https://git-scm.com/download>>
 * as-is,as-is?
@@ -18,7 +18,7 @@
 * $ git config --global user.name "hareyama"
 * $ git config --global user.email hareyama@example.com
 * $ git config --list
-## Gitリポジトリの取得
+## Gitリポジトリの取得（２つの方法）
 ### 1. 既存のプロジェクトから新たに作成　★
 * $ git init
 * .git ディレクトリ
@@ -33,7 +33,28 @@
 ## 状態の確認
 * Git Status
 ## ファイルの無視
+* $ touch .gitignore
 ## ファイルの比較
+### 作業ディレクトリとステージングエリアの比較
+* $ git diff
+### ステージングエリアと直近のコミットの比較
+* $ git diff --staged
+### 他のツールで比較（要設定。WinMergeなど）
+* $ git difftool
+## ファイルの削除
+* $ git rm log/\*.log
+* '\'は、Gitによるファイル名の展開
+## ファイルの移動（ファイル名の変更）
+* $ git mv file_from file_to
+## コミット履歴の閲覧
+* $ git log
+* $ git log --pretty=format:"%h %s" --graph
+## コミットのやり直し
+追加し忘れたファイルを追加して、  
+直前のコミットを上書き（コメントも修正できる）
+* $ git commit -m 'initial commit'
+* $ git add forgotten_file
+* $ git commit --amend
 ## Branchについて
 * あああ
 # [[Server構築へ|Git Server]]
