@@ -7,3 +7,10 @@
 * $ git fetch [remote-name]  
 リモートリポジトリをローカルリポジトリに反映する。  
 作業ディレクトリは影響を受けない。  
+## リモートからのプル
+* $ git pull
+フェッチを行い、自動でリモートブランチを現在のブランチにマージする。
+## リモートへのプッシュ
+* $ git push [remote-name] [branch-name]
+## リモートの調査
+* $ git remote show origin
