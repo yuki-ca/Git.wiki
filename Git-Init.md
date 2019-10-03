@@ -42,8 +42,8 @@
 ### 他のツールで比較（要設定。WinMergeなど）
 * $ git difftool
 ## ファイルの削除
-* $ git rm log/\*.log
-* '\'は、Gitによるファイル名の展開
+* $ git rm log/\\*.log
+* '\\'は、Gitによるファイル名の展開
 ## ファイルの移動（ファイル名の変更）
 * $ git mv file_from file_to
 ## コミット履歴の閲覧
