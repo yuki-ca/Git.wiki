@@ -60,5 +60,9 @@
 ## Branchについて
 ### Branchの作成
 * $ git branch [ブランチ名]
+### Branchの状態確認
+* $ git log --oneline --decorate
+### Branchの切り替え
+* $ git checkout [ブランチ名]
 # [[Server構築へ|Git Server]]
 # [コマンド集](https://github.com/androidh2/car_calc/wiki/Git)
