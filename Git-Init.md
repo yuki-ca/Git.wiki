@@ -58,6 +58,7 @@
 ## ファイルへの変更の取り消し
 * $ git checkout -- filename
 ## Branchについて
-* あああ
+### Branchの作成
+* $ git branch [ブランチ名]
 # [[Server構築へ|Git Server]]
 # [コマンド集](https://github.com/androidh2/car_calc/wiki/Git)
