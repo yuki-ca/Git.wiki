@@ -64,5 +64,8 @@
 * $ git log --oneline --decorate
 ### Branchの切り替え
 * $ git checkout [ブランチ名]
+行の追加
+ファイルの追加
+マージ
 # [[Server構築へ|Git Server]]
 # [コマンド集](https://github.com/androidh2/car_calc/wiki/Git)
