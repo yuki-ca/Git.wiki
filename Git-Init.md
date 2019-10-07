@@ -58,6 +58,8 @@
 ## ファイルへの変更の取り消し
 * $ git checkout -- filename
 ## Branchについて
+### Branchの一覧
+* $ git branch
 ### Branchの作成
 * $ git branch [ブランチ名]
 ### Branchの状態確認
