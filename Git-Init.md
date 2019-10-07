@@ -66,14 +66,15 @@
 * $ git checkout [ブランチ名]
 ### Branchの削除
 * $ git branch -d [ブランチ名]
+### Branchのマージ
+* git checkout [ブランチ名（マージ先）]
+* git merge [ブランチ名（マージ元）]
 ### 練習問題１（コンフリクトなし）
 masterブランチ：現行製品版  
 featureブランチ：次版の機能追加（ファイルの追加）  
 hotfixブランチ：バグ修正（行の追加・編集）  
 マージ（hotfix -> master）  
-* git checkout master
-* git merge hotfix
-マージ（feature -> master）  
+マージ（feature -> master）
 ### 練習問題２（コンフリクトあり）
 masterブランチ：メッセージの表示  
 featureブランチ：メッセージ内容の変更  
