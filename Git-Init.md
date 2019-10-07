@@ -64,9 +64,11 @@
 * $ git log --oneline --decorate --graph --all
 ### Branchの切り替え
 * $ git checkout [ブランチ名]
+### Branchの削除
+* $ git branch -d [ブランチ名]
 ### 練習問題
 masterブランチ：現行製品版  
-featureブランチ：機能追加（ファイルの追加）  
+featureブランチ：次版の機能追加（ファイルの追加）  
 hotfixブランチ：バグ修正（行の追加・編集）  
 マージ  
 * git checkout master
