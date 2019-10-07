@@ -65,7 +65,8 @@
 ### Branchの切り替え
 * $ git checkout [ブランチ名]
 ### 練習問題
-masterブランチ：機能追加（ファイルの追加）  
+masterブランチ：現行製品版  
+featureブランチ：機能追加（ファイルの追加）  
 bugfixブランチ：バグ修正（行の追加・編集）  
 マージ  
 # [[Server構築へ|Git Server]]
