@@ -61,11 +61,12 @@
 ### Branchの作成
 * $ git branch [ブランチ名]
 ### Branchの状態確認
-* $ git log --oneline --decorate
+* $ git log --oneline --decorate --graph --all
 ### Branchの切り替え
 * $ git checkout [ブランチ名]
-行の追加
-ファイルの追加
-マージ
+### 練習問題
+masterブランチ：機能追加（ファイルの追加）  
+bugfixブランチ：バグ修正（行の追加・編集）  
+マージ  
 # [[Server構築へ|Git Server]]
 # [コマンド集](https://github.com/androidh2/car_calc/wiki/Git)
