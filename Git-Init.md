@@ -67,7 +67,9 @@
 ### 練習問題
 masterブランチ：現行製品版  
 featureブランチ：機能追加（ファイルの追加）  
-bugfixブランチ：バグ修正（行の追加・編集）  
+hotfixブランチ：バグ修正（行の追加・編集）  
 マージ  
+* git checkout master
+* git merge hotfix
 # [[Server構築へ|Git Server]]
 # [コマンド集](https://github.com/androidh2/car_calc/wiki/Git)
