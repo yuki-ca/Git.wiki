@@ -66,10 +66,15 @@
 * $ git checkout [ブランチ名]
 ### Branchの削除
 * $ git branch -d [ブランチ名]
-### 練習問題
+### 練習問題１（コンフリクトなし）
 masterブランチ：現行製品版  
 featureブランチ：次版の機能追加（ファイルの追加）  
 hotfixブランチ：バグ修正（行の追加・編集）  
+マージ  
+### 練習問題２（コンフリクトあり）
+masterブランチ：メッセージの表示  
+featureブランチ：メッセージ内容の変更  
+hotfixブランチ：特定の条件時のみメッセージ表示  
 マージ  
 * git checkout master
 * git merge hotfix
