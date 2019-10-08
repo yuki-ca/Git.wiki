@@ -1,4 +1,7 @@
 # Gitの概要
+## 参考
+* [サルでもわかるGit入門](https://backlog.com/ja/git-tutorial/)
+* [Pro Git Book](https://git-scm.com/book/ja/v2)
 ## バージョン管理システム
 * 集中バージョン管理システム　←　VSS  
 * 分散バージョン管理システム　←　Git  
